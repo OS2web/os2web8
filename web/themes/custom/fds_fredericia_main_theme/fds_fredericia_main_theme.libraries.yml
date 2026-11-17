@@ -17,6 +17,7 @@ javascripts:
     js/accordion.js: {}
     dist/javascripts/app.js: {}
     'https://cdhsign.dk/cdh_player.js': { type: external }
+    src/javascripts/a11y.js: {}
   dependencies:
     - core/jquery
     - core/drupal
