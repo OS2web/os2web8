@@ -16692,6 +16692,13 @@ form#views-exposed-form-os2web-meetings-search-page-os2web-meeetings-search-page
   border: 1px solid #ebebec !important;
 }
 
+.search-input__button {
+  color: transparent !important;
+  text-indent: -9999px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
 .page-search-container #main-content main .region-content {
   padding-top: 0;
   padding-bottom: 0;
@@ -16793,6 +16800,9 @@ form#views-exposed-form-os2web-meetings-search-page-os2web-meeetings-search-page
   background-color: transparent;
   border: 0;
   width: 50px;
+  color: transparent;
+  text-indent: -9999px;
+  overflow: hidden;
 }
 .page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-actions:after {
   content: "\f002";
