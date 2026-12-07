@@ -129,3 +129,20 @@ function bc_utility_preprocess_status_messages(&$variables) {
 
 // Forbindelser
 // OG membership: Group Indholdselement from OG membership
+
+
+function bc_utility_library_info_alter(array &$libraries, $extension) {
+  if ($extension === 'ckeditor5_bookmark' && isset($libraries['ckeditor5.bookmark'])) {
+    $libraries['ckeditor5.bookmark']['js']['/core/assets/vendor/ckeditor5/bookmark/translations/da.js'] = [
+      'ckeditor5_langcode' => 'da',
+      'minified' => TRUE,
+      'preprocess' => TRUE,
+    ];
+    if (!empty($libraries['ckeditor5.bookmark']['dependencies'])) {
+      $libraries['ckeditor5.bookmark']['dependencies'] = array_values(array_diff(
+        $libraries['ckeditor5.bookmark']['dependencies'],
+        ['core/ckeditor5.translations']
+      ));
+    }
+  }
+}
