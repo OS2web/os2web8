@@ -425,11 +425,20 @@ document.addEventListener('DOMContentLoaded', function () {
 
 document.addEventListener('DOMContentLoaded', function() {
   const slider = document.querySelector('.slider');
-  const slidesContainer = document.querySelector('.slides-container');
-  const slides = Array.from(document.querySelectorAll('.slide-item'));
+
+  if (!slider) {
+    return;
+  }
+
+  const slidesContainer = slider.querySelector('.slides-container');
+  const slides = Array.from(slider.querySelectorAll('.slide-item'));
   const prev = slider.querySelector('.prev');
   const next = slider.querySelector('.next');
-  const dots = Array.from(document.querySelectorAll('.dot'));
+  const dots = Array.from(slider.querySelectorAll('.dot'));
+
+  if (!slidesContainer || !slides.length || !prev || !next) {
+    return;
+  }
 
   let slideInterval = setInterval(nextSlide, 5000);
   let currentIndex = 0;
