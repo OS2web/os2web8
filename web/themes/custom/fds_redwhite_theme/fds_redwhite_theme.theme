@@ -39,27 +39,33 @@ function fds_redwhite_theme_preprocess_page(array &$variables) {
 }
 
 /**
- * Implements hook_block_view_BASE_BLOCK_ID_alter().
+ * Implements hook_preprocess_block().
  *
  * Point "Søg i dagsordener og referater" to Ringsted's external agenda
  * search and forward the current search query.
  */
-function fds_redwhite_theme_block_view_os2web_meetings_search_rel_search_page_link_alter(array &$build) {
+function fds_redwhite_theme_preprocess_block(array &$variables) {
+  if (($variables['plugin_id'] ?? '') !== 'os2web_meetings_search_rel_search_page_link') {
+    return;
+  }
+
   $route = \Drupal::routeMatch()->getRouteObject();
   if (!$route || $route->getDefault('view_id') !== 'os2web_search') {
     return;
   }
 
   $search_query = (string) \Drupal::request()->query->get('sq', '');
-  $query = http_build_query([
-    'request.kriterie.udvalgId' => '',
-    'request.kriterie.fritekst' => $search_query,
-  ], '', '&', PHP_QUERY_RFC3986);
+  $external_url = Url::fromUri('https://dagsordener.ringsted.dk/', [
+    'query' => [
+      'request.kriterie.udvalgId' => '',
+      'request.kriterie.fritekst' => $search_query,
+    ],
+  ]);
 
-  $url = 'https://dagsordener.ringsted.dk/?' . $query;
-  $build['content']['#markup'] = Markup::create(t('Søg i <a href=":url">dagsordener og referater</a>', [
-    ':url' => $url,
-  ]));
+  $link = Link::fromTextAndUrl(t('dagsordener og referater'), $external_url)->toString();
+  $variables['content'] = [
+    '#markup' => Markup::create(t('Søg i') . ' ' . $link),
+  ];
 }
 
 /**
