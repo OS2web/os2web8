@@ -75,6 +75,7 @@
         "drupal/field_group": "^4.0",
         "drupal/field_permissions": "^1.5",
         "drupal/file_delete": "^3.0",
+        "drupal/file_management": "^2.1",
         "drupal/flood_control": "^3.0",
         "drupal/form_options_attributes": "^2.0",
         "drupal/gdpr": "^3.1",
@@ -142,6 +143,7 @@
         "drupal/workbench_moderation": "^1.7",
         "drupal/xmlsitemap": "^2.0",
         "drush/drush": "^13",
+        "mglaman/composer-drupal-lenient": "^2.0",
         "os2core/os2core": "dev-drupal11",
         "os2web/os2web": "dev-drupal11",
         "os2web/os2web_borgerdk": "dev-master",
@@ -179,6 +181,7 @@
             "drupal/console-extend-plugin": true,
             "drupal/core-composer-scaffold": true,
             "drupal/core-project-message": true,
+            "mglaman/composer-drupal-lenient": true,
             "php-http/discovery": true,
             "phpstan/extension-installer": true,
             "simplesamlphp/composer-module-installer": true,
@@ -203,6 +206,9 @@
             },
             "drupal/search_api_synonym": {
                 "3542593 - Fix dependency on Drupal Console, pages crash when there's no Drupal Console in the project\n": "https://git.drupalcode.org/project/search_api_synonym/-/merge_requests/32.diff"
+            },
+            "drupal/file_management": {
+                "3430563 - Automated Drupal 11 compatibility fixes for file_management": "https://www.drupal.org/files/issues/2026-01-28/file_management-3430563-d11-compatibility-11.patch"
             }
         },
         "drupal-scaffold": {
@@ -259,6 +265,9 @@
                 "  * Remove the plugin that prints this message:",
                 "      composer remove drupal/core-project-message"
             ]
+        },
+        "drupal-lenient": {
+            "allowed-list": ["drupal/file_management"]
         }
     }
 }
