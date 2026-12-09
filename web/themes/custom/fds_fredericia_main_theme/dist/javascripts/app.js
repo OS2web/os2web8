@@ -3568,11 +3568,20 @@ document.addEventListener('DOMContentLoaded', function () {
 
 document.addEventListener('DOMContentLoaded', function() {
   const slider = document.querySelector('.slider');
-  const slidesContainer = document.querySelector('.slides-container');
-  const slides = Array.from(document.querySelectorAll('.slide-item'));
+
+  if (!slider) {
+    return;
+  }
+
+  const slidesContainer = slider.querySelector('.slides-container');
+  const slides = Array.from(slider.querySelectorAll('.slide-item'));
   const prev = slider.querySelector('.prev');
   const next = slider.querySelector('.next');
-  const dots = Array.from(document.querySelectorAll('.dot'));
+  const dots = Array.from(slider.querySelectorAll('.dot'));
+
+  if (!slidesContainer || !slides.length || !prev || !next) {
+    return;
+  }
 
   let slideInterval = setInterval(nextSlide, 5000);
   let currentIndex = 0;
@@ -3750,7 +3759,7 @@ document.addEventListener('DOMContentLoaded', function() {
 (function ($, Drupal) {
   Drupal.behaviors.myFooterBehaviour = {
     attach: function (context, settings) {
-      $('body', context).once('footerToggle').each(function () {
+      $(once('footerToggle', 'body', context)).each(function () {
         if ($(this).has('footer.footer-alternativ-wrapper').length) {
           $('footer.d-print-none').css('display', 'none');
         }
@@ -3762,7 +3771,7 @@ document.addEventListener('DOMContentLoaded', function() {
 (function ($, Drupal) {
   Drupal.behaviors.showDefaultBannerBehavior = {
     attach: function (context, settings) {
-      $('body', context).once('bannerToggle').each(function () {
+      $(once('bannerToggle', 'body', context)).each(function () {
         if (!$(this).has('#block-fds-fredericia-main-theme-paragraph-banner').length &&
           !$(this).has('#block-fds-fredericia-main-theme-os2web-search-os2web-search-page-banner-search').length) {
           $('.default-banner-wrapper').css('display', 'block');
