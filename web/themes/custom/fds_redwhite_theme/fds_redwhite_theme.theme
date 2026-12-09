@@ -3,6 +3,7 @@
 use Drupal\Core\Field\EntityReferenceFieldItemListInterface;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Link;
+use Drupal\Core\Render\Markup;
 use Drupal\Core\Url;
 use Drupal\taxonomy\Entity\Term;
 
@@ -35,6 +36,30 @@ function fds_redwhite_theme_preprocess_page(array &$variables) {
     $variables['custom_logo'] = $logo['url'];
   }
 
+}
+
+/**
+ * Implements hook_block_view_BASE_BLOCK_ID_alter().
+ *
+ * Point "Søg i dagsordener og referater" to Ringsted's external agenda
+ * search and forward the current search query.
+ */
+function fds_redwhite_theme_block_view_os2web_meetings_search_rel_search_page_link_alter(array &$build) {
+  $route = \Drupal::routeMatch()->getRouteObject();
+  if (!$route || $route->getDefault('view_id') !== 'os2web_search') {
+    return;
+  }
+
+  $search_query = (string) \Drupal::request()->query->get('sq', '');
+  $query = http_build_query([
+    'request.kriterie.udvalgId' => '',
+    'request.kriterie.fritekst' => $search_query,
+  ], '', '&', PHP_QUERY_RFC3986);
+
+  $url = 'https://dagsordener.ringsted.dk/?' . $query;
+  $build['content']['#markup'] = Markup::create(t('Søg i <a href=":url">dagsordener og referater</a>', [
+    ':url' => $url,
+  ]));
 }
 
 /**
