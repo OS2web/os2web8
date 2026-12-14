@@ -1,0 +1,57 @@
+<?php
+
+use Drupal\Core\Messenger\MessengerInterface;
+use Drupal\Core\Site\Settings;
+use Drupal\subsite_gate\Utility\SubsiteGateHostResolver;
+
+/**
+ * Implements hook_simplesamlphp_auth_allow_login().
+ *
+ * Denies SAML login unless the SAML attribute "subsite_group" matches this
+ * site's required value.
+ *
+ * The required value is read from settings.php (recommended).
+ */
+function subsite_gate_simplesamlphp_auth_allow_login(array $attributes) : bool {
+  $attr_name = 'subsite_group';
+
+  // Option A (recommended): per-site config in settings.php via $settings[].
+  $required = (string) Settings::get('subsite_gate_required_subsite_group', '');
+
+  // Optional fallback: derive required group from hostname.
+  if ($required === '') {
+    $required = (string) SubsiteGateHostResolver::requiredFromCurrentHost();
+  }
+
+  if ($required === '') {
+    \Drupal::logger('subsite_gate')->error('No subsite_gate_required_subsite_group configured (and no hostname fallback could be derived).');
+    \Drupal::messenger()->addError(t('Access configuration error. Contact support.'));
+    return FALSE;
+  }
+
+  // Read SAML attribute safely (string or array).
+  $values = [];
+
+  if (isset($attributes[$attr_name])) {
+    $raw = $attributes[$attr_name];
+
+    if (is_array($raw)) {
+      $values = array_map('strval', $raw);
+    }
+    else {
+      $values = [(string) $raw];
+    }
+  }
+
+if (!in_array($required, $values, TRUE)) {
+    \Drupal::logger('subsite_gate')->warning('Login denied. subsite_group="@value" required="@required".', [
+      '@value' => implode(', ', $values), 
+      '@required' => $required,
+    ]);
+
+    \Drupal::messenger()->addError(t('You are not allowed to access this site.'));
+    return FALSE;
+  }
+
+  return TRUE;
+}

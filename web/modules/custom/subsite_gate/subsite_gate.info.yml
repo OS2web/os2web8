@@ -1,0 +1,6 @@
+name: Subsite Gate (SAML)
+type: module
+description: Restricts SimpleSAMLphp login based on a per-subsite required SAML attribute (subsite_group), with hostname-derived fallback.
+core_version_requirement: ^10.5 || ^11
+dependencies:
+  - simplesamlphp_auth:simplesamlphp_auth

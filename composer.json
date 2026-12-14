@@ -26,13 +26,18 @@
             "type": "vcs",
             "url": "https://github.com/bellcom/borgerdk-php"
         },
-	{
-		"type": "vcs",
-		"url": "https://github.com/bellcom/access_latest"
-	}
+        {
+            "type": "vcs",
+            "url": "https://github.com/bellcom/access_latest"
+        },
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
     ],
     "require": {
         "bellcom/fds_base_theme": "dev-drupal10",
+        "bower-asset/photoswipe": "^5",
         "composer/installers": "^2.0",
         "cweagans/composer-patches": "^1.7",
         "drupal/access_latest": "dev-main",
@@ -144,6 +149,8 @@
         "drupal/xmlsitemap": "^2.0",
         "drush/drush": "^13",
         "mglaman/composer-drupal-lenient": "^2.0",
+        "mnsami/composer-custom-directory-installer": "^2.3",
+        "npm-asset/photoswipe-dynamic-caption-plugin": "^1",
         "os2core/os2core": "dev-drupal11",
         "os2web/os2web": "dev-drupal11",
         "os2web/os2web_borgerdk": "dev-master",
@@ -182,6 +189,7 @@
             "drupal/core-composer-scaffold": true,
             "drupal/core-project-message": true,
             "mglaman/composer-drupal-lenient": true,
+            "mnsami/composer-custom-directory-installer": true,
             "php-http/discovery": true,
             "phpstan/extension-installer": true,
             "simplesamlphp/composer-module-installer": true,
@@ -216,12 +224,18 @@
                 "web-root": "web/"
             }
         },
+        "installer-types": [
+            "npm-asset",
+            "bower-asset"
+        ],
         "installer-paths": {
             "web/core": [
                 "type:drupal-core"
             ],
             "web/libraries/{$name}": [
-                "type:drupal-library"
+                "type:drupal-library",
+                "type:npm-asset",
+                "type:bower-asset"
             ],
             "web/modules/contrib/{$name}": [
                 "type:drupal-module"
