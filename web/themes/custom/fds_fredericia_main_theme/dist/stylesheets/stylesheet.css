@@ -16696,7 +16696,7 @@ form#views-exposed-form-os2web-meetings-search-page-os2web-meeetings-search-page
   padding-top: 0;
   padding-bottom: 0;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper {
+.page-search-container #main-content main .region-content .upper-search-wrapper {
   padding: 60px 0 50px 0;
   background-color: #00335b;
   display: -webkit-box;
@@ -16711,7 +16711,7 @@ form#views-exposed-form-os2web-meetings-search-page-os2web-meeetings-search-page
       -ms-flex-align: center;
           align-items: center;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .search-form-button-wrapper {
+.page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -16719,7 +16719,7 @@ form#views-exposed-form-os2web-meetings-search-page-os2web-meeetings-search-page
   width: 100%;
   gap: 20px;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .search-form-button-wrapper .search-close-btn {
+.page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper .search-close-btn {
   background-color: transparent;
   border: 0;
   display: -webkit-box;
@@ -16734,7 +16734,7 @@ form#views-exposed-form-os2web-meetings-search-page-os2web-meeetings-search-page
       -ms-flex-align: center;
           align-items: center;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .search-form-button-wrapper .search-close-btn i {
+.page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper .search-close-btn i {
   background-color: white;
   width: 45px;
   height: 45px;
@@ -16751,18 +16751,18 @@ form#views-exposed-form-os2web-meetings-search-page-os2web-meeetings-search-page
   border-radius: 50%;
   color: #00335b;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .search-form-button-wrapper .search-close-btn span {
+.page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper .search-close-btn span {
   color: white;
   text-transform: uppercase;
   font-weight: 700;
   font-size: 16px;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .search-form-button-wrapper form {
+.page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper form {
   max-width: 1400px;
   width: 100%;
   padding: 0 15px;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .search-form-button-wrapper form .form--inline {
+.page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper form .form--inline {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -16772,11 +16772,11 @@ form#views-exposed-form-os2web-meetings-search-page-os2web-meeetings-search-page
   position: relative;
   background-color: white;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-item {
+.page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-item {
   width: 100%;
   margin: 0;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-item .search-input__input, .page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-item .form-input {
+.page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-item .search-input__input, .page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-item .form-input {
   height: 75px;
   border-radius: 0;
   padding: 0 0 0 20px;
@@ -16784,19 +16784,20 @@ form#views-exposed-form-os2web-meetings-search-page-os2web-meeetings-search-page
   width: 100%;
   margin: 0;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-actions {
+.page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-actions {
   position: absolute;
   right: 20px;
   margin: 0;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-actions input {
+.page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-actions input {
   background-color: transparent;
   border: 0;
   width: 50px;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-actions:after {
+.page-search-container #main-content main .region-content .upper-search-wrapper .search-form-button-wrapper form .form--inline .form-actions:after {
   content: "\f002";
-  font-family: "FontAwesome";
+  font-family: "Font Awesome 6 Free", "FontAwesome";
+  font-weight: 900;
   position: absolute;
   color: #00335b;
   display: block;
@@ -16806,7 +16807,7 @@ form#views-exposed-form-os2web-meetings-search-page-os2web-meeetings-search-page
   left: 50%;
   pointer-events: none;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .block-facets {
+.page-search-container #main-content main .region-content .upper-search-wrapper .block-facets {
   max-width: 1400px;
   margin: 0 auto;
   width: 100%;
@@ -16820,7 +16821,7 @@ form#views-exposed-form-os2web-meetings-search-page-os2web-meeetings-search-page
   gap: 15px;
 }
 @media only screen and (max-width: 400px) {
-  .page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .block-facets {
+  .page-search-container #main-content main .region-content .upper-search-wrapper .block-facets {
     -webkit-box-orient: vertical;
     -webkit-box-direction: normal;
         -ms-flex-direction: column;
@@ -16830,34 +16831,34 @@ form#views-exposed-form-os2web-meetings-search-page-os2web-meeetings-search-page
             align-items: flex-start;
   }
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .block-facets h2 {
+.page-search-container #main-content main .region-content .upper-search-wrapper .block-facets h2 {
   margin: 0;
   color: white;
   font-weight: 700;
   font-size: 18px;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .block-facets .facets-widget-links ul {
+.page-search-container #main-content main .region-content .upper-search-wrapper .block-facets .facets-widget-links ul {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
   margin: 0;
   gap: 20px;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .block-facets .facets-widget-links ul .facet-item {
+.page-search-container #main-content main .region-content .upper-search-wrapper .block-facets .facets-widget-links ul .facet-item {
   color: white;
   margin: 0;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .block-facets .facets-widget-links ul .facet-item a {
+.page-search-container #main-content main .region-content .upper-search-wrapper .block-facets .facets-widget-links ul .facet-item a {
   color: white;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .block-facets .facets-widget-links ul .facet-item a:hover {
+.page-search-container #main-content main .region-content .upper-search-wrapper .block-facets .facets-widget-links ul .facet-item a:hover {
   text-decoration: underline;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .block-facets .facets-widget-links ul .facet-item a.is-active {
+.page-search-container #main-content main .region-content .upper-search-wrapper .block-facets .facets-widget-links ul .facet-item a.is-active {
   text-decoration: none;
   font-weight: bold;
 }
-.page-search-container #main-content main .region-content .views-exposed-form .upper-search-wrapper .block-facets .facets-widget-links ul .facet-item a .facet-item__status {
+.page-search-container #main-content main .region-content .upper-search-wrapper .block-facets .facets-widget-links ul .facet-item a .facet-item__status {
   display: none;
 }
 .page-search-container #main-content main .region-content .block-system-main-block {
