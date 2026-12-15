@@ -1,0 +1,3 @@
+services:
+  fic_office_hours.season_display_filter:
+    class: Drupal\fic_office_hours\OfficeHoursSeasonDisplayFilter
