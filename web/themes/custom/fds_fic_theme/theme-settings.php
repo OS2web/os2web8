@@ -1,5 +1,7 @@
 <?php
 
+if (!defined('FILE_STATUS_PERMANENT')) { define('FILE_STATUS_PERMANENT', 1); }
+
 use Drupal\Core\File\FileSystemInterface;
 use Drupal\Core\Form\FormStateInterface;
 
@@ -144,7 +146,44 @@ function fds_fic_theme_form_system_theme_settings_alter(&$form, Drupal\Core\Form
     '#description' => t('Teksten i knappen'),
   ];
 
+  $form['silktide'] = [
+    '#type' => 'details',
+    '#title' => t('Silktide Analytics'),
+    '#open' => TRUE,
+  ];
+  $form['silktide']['silktide_script_src'] = [
+    '#type' => 'textfield',
+    '#title' => t('Silktide script-URL'),
+    '#default_value' => theme_get_setting('silktide_script_src'),
+    '#description' => t('Indsæt URL fra Silktide, fx https://analytics.silktide.com/xxxxxxxx.js. Hvert site skal have sit eget script. Lad feltet være tomt for at slå tracking fra.'),
+    '#maxlength' => 255,
+  ];
 
+  $form['facebook_pixel'] = [
+    '#type' => 'details',
+    '#title' => t('Facebook Pixel'),
+    '#open' => TRUE,
+  ];
+  $form['facebook_pixel']['facebook_pixel_id'] = [
+    '#type' => 'textfield',
+    '#title' => t('Facebook Pixel ID'),
+    '#default_value' => theme_get_setting('facebook_pixel_id'),
+    '#description' => t('Indsæt Pixel ID fra Meta Events Manager. Hvert site skal have sit eget ID. Pixel loades kun efter marketing-samtykke via Cookie Information. Lad feltet være tomt for at slå tracking fra.'),
+    '#maxlength' => 20,
+  ];
+
+  $form['language'] = [
+    '#type' => 'details',
+    '#title' => t('Sprogvælger'),
+    '#group' => 'fds_base_theme',
+  ];
+
+  $form['language']['language_picker'] = [
+    '#type' => 'checkbox',
+    '#title' => t('Vis sprogvælger i header'),
+    '#default_value' => theme_get_setting('language_picker'),
+    '#description' => t('Viser sprogvælgeren i headeren på alle skærmstørrelser.'),
+  ];
 
 }
 

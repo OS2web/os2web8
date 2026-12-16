@@ -14302,7 +14302,7 @@ body .section--banner-search form#views-exposed-form-os2web-search-os2web-search
 }
 footer {
   margin-top: 80px;
-  background-color: #222222;
+  background-color: #000000;
   color: white !important;
 }
 footer .footer-top {
@@ -14776,6 +14776,9 @@ header {
   padding-bottom: 100px;
 }
 
+.language-dropdown {
+  position: relative;
+}
 .language-dropdown .language-dropdown-toggle {
   position: relative;
   background-color: transparent;
@@ -19830,6 +19833,23 @@ ul.related-links a:hover {
   border-radius: 4px;
   font-size: 1.5rem;
   height: 45px;
+  color: #000;
+  background-color: #fff;
+}
+.newsletter-subscription__input input::-webkit-input-placeholder {
+  color: #666;
+}
+.newsletter-subscription__input input::-moz-placeholder {
+  color: #666;
+}
+.newsletter-subscription__input input:-ms-input-placeholder {
+  color: #666;
+}
+.newsletter-subscription__input input::-ms-input-placeholder {
+  color: #666;
+}
+.newsletter-subscription__input input::placeholder {
+  color: #666;
 }
 .newsletter-subscription__input input:focus {
   outline: none;
@@ -23404,6 +23424,9 @@ a.entity-preview--os2web-registration, a.entity-preview--os2web-registration:hov
   -o-object-fit: cover;
      object-fit: cover;
 }
+.paragraph-50-50-wrapper .image-side .field--name-field-fifty-fifty-image {
+  width: 100%;
+}
 .paragraph-50-50-wrapper .image-side .media--type-os2web-video {
   height: 100%;
 }
@@ -23627,6 +23650,51 @@ a.entity-preview--os2web-registration, a.entity-preview--os2web-registration:hov
   background-color: rgba(0, 0, 0, 0.9);
   border-color: rgba(0, 0, 0, 0.9);
 }
+.paragraph-50-50-wrapper .text-side .cta-buttons.button-black .field--name-field-fifty-fifty-link a {
+  background-color: black;
+  border-color: black;
+  color: #fff;
+}
+.paragraph-50-50-wrapper .text-side .cta-buttons.button-black .field--name-field-fifty-fifty-link a:hover {
+  background-color: rgba(0, 0, 0, 0.9);
+  border-color: rgba(0, 0, 0, 0.9);
+}
+.paragraph-50-50-wrapper .text-side .cta-buttons.button-purple .field--name-field-fifty-fifty-link .field__item a {
+  background-color: #923a9b;
+  border-color: #923a9b;
+  color: #fff;
+}
+.paragraph-50-50-wrapper .text-side .cta-buttons.button-purple .field--name-field-fifty-fifty-link .field__item a:hover {
+  background-color: rgba(146, 58, 155, 0.9);
+  border-color: rgba(146, 58, 155, 0.9);
+}
+.paragraph-50-50-wrapper .text-side .cta-buttons.button-purple .field--name-field-fifty-fifty-link a {
+  background-color: #923a9b;
+  border-color: #923a9b;
+  color: #fff;
+}
+.paragraph-50-50-wrapper .text-side .cta-buttons.button-purple .field--name-field-fifty-fifty-link a:hover {
+  background-color: rgba(146, 58, 155, 0.9);
+  border-color: rgba(146, 58, 155, 0.9);
+}
+.paragraph-50-50-wrapper .text-side .cta-buttons.button-green .field--name-field-fifty-fifty-link .field__item a {
+  background-color: #55b03b;
+  border-color: #55b03b;
+  color: #000;
+}
+.paragraph-50-50-wrapper .text-side .cta-buttons.button-green .field--name-field-fifty-fifty-link .field__item a:hover {
+  background-color: rgba(85, 176, 59, 0.9);
+  border-color: rgba(85, 176, 59, 0.9);
+}
+.paragraph-50-50-wrapper .text-side .cta-buttons.button-green .field--name-field-fifty-fifty-link a {
+  background-color: #55b03b;
+  border-color: #55b03b;
+  color: #000;
+}
+.paragraph-50-50-wrapper .text-side .cta-buttons.button-green .field--name-field-fifty-fifty-link a:hover {
+  background-color: rgba(85, 176, 59, 0.9);
+  border-color: rgba(85, 176, 59, 0.9);
+}
 .paragraph-50-50-wrapper .text-side .paragraph-50-50-description table {
   width: 100%;
 }
@@ -23678,6 +23746,65 @@ a.entity-preview--os2web-registration, a.entity-preview--os2web-registration:hov
   -webkit-box-align: center;
       -ms-flex-align: center;
           align-items: center;
+}
+
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .text-side-white .aabningstider-hours {
+  color: #fff;
+}
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .text-side-black .aabningstider-hours {
+  color: #000;
+}
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .text-side-gray .aabningstider-hours {
+  color: #b2b2b3;
+}
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .aabningstider-hours {
+  width: 100%;
+}
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .aabningstider-hours .office-hours,
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .aabningstider-hours .office-hours__item,
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .aabningstider-hours .office-hours__item-label,
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .aabningstider-hours .office-hours__item-slots,
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .aabningstider-hours .office-hours__item-comments {
+  color: inherit;
+}
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .aabningstider-hours .office-hours__item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: baseline;
+      -ms-flex-align: baseline;
+          align-items: baseline;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  margin: 0;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid currentColor;
+}
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .aabningstider-hours .office-hours__item:last-child {
+  border-bottom: 0;
+}
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .aabningstider-hours .office-hours__item > span:not(.office-hours__item-label):not(.office-hours__item-slots):not(.office-hours__item-comments) {
+  display: none;
+}
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .aabningstider-hours .office-hours__item-label {
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 auto;
+          flex: 0 0 auto;
+  width: auto !important;
+  margin: 0;
+  padding: 0;
+  font-weight: 600;
+}
+.paragraph-50-50-wrapper.paragraph--type--aabningstider .aabningstider-hours .office-hours__item-slots {
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 auto;
+          flex: 0 0 auto;
+  margin-left: auto;
+  text-align: right;
+  white-space: nowrap;
 }
 
 .events-slider {
@@ -24055,6 +24182,25 @@ a {
 }
 .entity-default--os2web-wrapper.background-color--tertiary .paragraph--type--newsletter-subscription .newsletter-subscription__container .newsletter-content-wrapper .newsletter-subscription__description * {
   color: black;
+}
+.entity-default--os2web-wrapper.background-color--tertiary .paragraph--type--newsletter-subscription .newsletter-subscription__container .newsletter-content-wrapper .newsletter-subscription__input input {
+  color: #000;
+  background-color: #fff;
+}
+.entity-default--os2web-wrapper.background-color--tertiary .paragraph--type--newsletter-subscription .newsletter-subscription__container .newsletter-content-wrapper .newsletter-subscription__input input::-webkit-input-placeholder {
+  color: #666;
+}
+.entity-default--os2web-wrapper.background-color--tertiary .paragraph--type--newsletter-subscription .newsletter-subscription__container .newsletter-content-wrapper .newsletter-subscription__input input::-moz-placeholder {
+  color: #666;
+}
+.entity-default--os2web-wrapper.background-color--tertiary .paragraph--type--newsletter-subscription .newsletter-subscription__container .newsletter-content-wrapper .newsletter-subscription__input input:-ms-input-placeholder {
+  color: #666;
+}
+.entity-default--os2web-wrapper.background-color--tertiary .paragraph--type--newsletter-subscription .newsletter-subscription__container .newsletter-content-wrapper .newsletter-subscription__input input::-ms-input-placeholder {
+  color: #666;
+}
+.entity-default--os2web-wrapper.background-color--tertiary .paragraph--type--newsletter-subscription .newsletter-subscription__container .newsletter-content-wrapper .newsletter-subscription__input input::placeholder {
+  color: #666;
 }
 
 .entity-default--os2web-wrapper.background-color--quaternary {
@@ -24642,6 +24788,66 @@ nav li:before {
     display: none !important;
   }
 }
+body.fic-node-modal-open {
+  overflow: hidden;
+}
+
+.fic-node-modal .fic-node-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 9998;
+}
+.fic-node-modal .fic-node-modal__dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  width: min(92vw, 720px);
+  max-height: 85vh;
+  overflow: auto;
+  background: #ffffff;
+  border-radius: 10px;
+  -webkit-box-shadow: 0 20px 70px rgba(0, 0, 0, 0.25);
+          box-shadow: 0 20px 70px rgba(0, 0, 0, 0.25);
+  z-index: 9999;
+  padding: 32px 24px 24px;
+}
+.fic-node-modal .fic-node-modal__close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  border: 0;
+  background: transparent;
+  font-size: 32px;
+  line-height: 1;
+  color: #231f20;
+  cursor: pointer;
+}
+.fic-node-modal .fic-node-modal__title {
+  margin: 0 0 16px;
+  color: #231f20;
+}
+.fic-node-modal .fic-node-modal__body {
+  color: #231f20;
+}
+.fic-node-modal .fic-node-modal__reopen-btn {
+  position: fixed;
+  left: 16px;
+  bottom: 20px;
+  z-index: 9997;
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 16px;
+  background: #00335b;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+  -webkit-box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+          box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
 * {
   -moz-osx-font-smoothing: grayscale;
   -webkit-font-smoothing: antialiased;

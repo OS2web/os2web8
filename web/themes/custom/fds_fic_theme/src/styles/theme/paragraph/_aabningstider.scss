@@ -1,0 +1,68 @@
+// |--------------------------------------------------------------------------
+// | Åbningstider paragraph
+// |--------------------------------------------------------------------------
+// |
+// | Reuses .paragraph-50-50-wrapper styling. Office hours list layout.
+// |
+
+.paragraph-50-50-wrapper.paragraph--type--aabningstider {
+  // Text color is set on spans in 50/50; set it on the list so borders follow.
+  .text-side-white .aabningstider-hours {
+    color: #fff;
+  }
+
+  .text-side-black .aabningstider-hours {
+    color: #000;
+  }
+
+  .text-side-gray .aabningstider-hours {
+    color: #b2b2b3;
+  }
+
+  .aabningstider-hours {
+    width: 100%;
+
+    .office-hours,
+    .office-hours__item,
+    .office-hours__item-label,
+    .office-hours__item-slots,
+    .office-hours__item-comments {
+      color: inherit;
+    }
+
+    .office-hours__item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      width: 100%;
+      margin: 0;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid currentColor;
+
+      &:last-child {
+        border-bottom: 0;
+      }
+
+      // Office Hours inserts empty <span><br></span> for line breaks — hide them.
+      > span:not(.office-hours__item-label):not(.office-hours__item-slots):not(.office-hours__item-comments) {
+        display: none;
+      }
+    }
+
+    .office-hours__item-label {
+      flex: 0 0 auto;
+      width: auto !important; // Override inline width from Office Hours formatter
+      margin: 0;
+      padding: 0;
+      font-weight: 600;
+    }
+
+    .office-hours__item-slots {
+      flex: 0 0 auto;
+      margin-left: auto;
+      text-align: right;
+      white-space: nowrap;
+    }
+  }
+}
