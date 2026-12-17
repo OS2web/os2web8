@@ -15002,12 +15002,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/OS2web/os2web_meetings.git",
-                "reference": "9800c8f3b6cd5b75965c49ab4311a72446777f66"
+                "reference": "9619831e1a5fbe53d7a3e89e5bb69ff849c22605"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/OS2web/os2web_meetings/zipball/9800c8f3b6cd5b75965c49ab4311a72446777f66",
-                "reference": "9800c8f3b6cd5b75965c49ab4311a72446777f66",
+                "url": "https://api.github.com/repos/OS2web/os2web_meetings/zipball/9619831e1a5fbe53d7a3e89e5bb69ff849c22605",
+                "reference": "9619831e1a5fbe53d7a3e89e5bb69ff849c22605",
                 "shasum": ""
             },
             "require": {
@@ -15025,7 +15025,7 @@
                 "issues": "https://github.com/OS2web/os2web_meetings/issues",
                 "source": "https://github.com/OS2web/os2web_meetings/tree/drupal10"
             },
-            "time": "2026-02-04T15:47:53+00:00"
+            "time": "2026-12-17T11:45:56+00:00"
         },
         {
             "name": "os2web/os2web_meetings_acadre",
@@ -15033,12 +15033,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/OS2web/os2web_meetings_acadre.git",
-                "reference": "b41caa29adf61de4d4165a9825a54efc03c60265"
+                "reference": "b693e40881662d5080170e30f5783551685c2985"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/OS2web/os2web_meetings_acadre/zipball/b41caa29adf61de4d4165a9825a54efc03c60265",
-                "reference": "b41caa29adf61de4d4165a9825a54efc03c60265",
+                "url": "https://api.github.com/repos/OS2web/os2web_meetings_acadre/zipball/b693e40881662d5080170e30f5783551685c2985",
+                "reference": "b693e40881662d5080170e30f5783551685c2985",
                 "shasum": ""
             },
             "require": {
@@ -15056,7 +15056,7 @@
                 "issues": "https://github.com/OS2web/os2web_meetings_acadre/issues",
                 "source": "https://github.com/OS2web/os2web_meetings_acadre/tree/master"
             },
-            "time": "2026-02-12T11:50:46+00:00"
+            "time": "2026-12-17T11:47:18+00:00"
         },
         {
             "name": "os2web/os2web_meetings_agman",
@@ -15095,12 +15095,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/OS2web/os2web_meetings_edoc.git",
-                "reference": "e3a4467b853bd0bee198424d9c6263301e278b5b"
+                "reference": "9abf5816a9e0aaf566ec025b2c3a942e25afd079"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/OS2web/os2web_meetings_edoc/zipball/e3a4467b853bd0bee198424d9c6263301e278b5b",
-                "reference": "e3a4467b853bd0bee198424d9c6263301e278b5b",
+                "url": "https://api.github.com/repos/OS2web/os2web_meetings_edoc/zipball/9abf5816a9e0aaf566ec025b2c3a942e25afd079",
+                "reference": "9abf5816a9e0aaf566ec025b2c3a942e25afd079",
                 "shasum": ""
             },
             "require": {
@@ -15118,7 +15118,7 @@
                 "issues": "https://github.com/OS2web/os2web_meetings_edoc/issues",
                 "source": "https://github.com/OS2web/os2web_meetings_edoc/tree/master"
             },
-            "time": "2026-02-12T11:53:29+00:00"
+            "time": "2026-12-17T11:46:41+00:00"
         },
         {
             "name": "os2web/os2web_meetings_edoc_fujitsu",
@@ -15126,12 +15126,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/OS2web/os2web_meetings_edoc_fujitsu.git",
-                "reference": "24e87ac10864ae4dca99d4b27fd5b06541f6bc85"
+                "reference": "b624532182721a8b13bfe8a3e14df1d3925aa776"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/OS2web/os2web_meetings_edoc_fujitsu/zipball/24e87ac10864ae4dca99d4b27fd5b06541f6bc85",
-                "reference": "24e87ac10864ae4dca99d4b27fd5b06541f6bc85",
+                "url": "https://api.github.com/repos/OS2web/os2web_meetings_edoc_fujitsu/zipball/b624532182721a8b13bfe8a3e14df1d3925aa776",
+                "reference": "b624532182721a8b13bfe8a3e14df1d3925aa776",
                 "shasum": ""
             },
             "require": {
@@ -15148,7 +15148,7 @@
                 "issues": "https://github.com/OS2web/os2web_meetings_edoc_fujitsu/issues",
                 "source": "https://github.com/OS2web/os2web_meetings_edoc_fujitsu/tree/drupal10"
             },
-            "time": "2026-02-12T11:48:41+00:00"
+            "time": "2026-12-17T11:47:41+00:00"
         },
         {
             "name": "os2web/os2web_news",
