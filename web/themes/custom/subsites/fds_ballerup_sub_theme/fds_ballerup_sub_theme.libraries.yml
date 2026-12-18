@@ -12,6 +12,7 @@ javascripts:
   js:
     "https://unpkg.com/@popperjs/core@2": { type: external }
     "https://unpkg.com/tippy.js@6": { type: external }
+    js/tns.js: {}
     dist/javascripts/app.js: {}
   dependencies:
     - core/drupal
