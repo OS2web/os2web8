@@ -54,9 +54,9 @@
         "drupal/content_access": "^2.0",
         "drupal/content_moderation_notifications": "^3.6",
         "drupal/cookieinformation": "^2.2",
-        "drupal/core-composer-scaffold": "10.6.22",
-        "drupal/core-project-message": "10.6.22",
-        "drupal/core-recommended": "10.6.22",
+        "drupal/core-composer-scaffold": "10.6.24",
+        "drupal/core-project-message": "10.6.24",
+        "drupal/core-recommended": "10.6.24",
         "drupal/crop": "^2.4",
         "drupal/css_editor": "^2.0",
         "drupal/csv_importer": "^1.16",
@@ -180,17 +180,18 @@
     "config": {
         "allow-plugins": {
             "composer/installers": true,
+            "cweagans/composer-patches": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "drupal/console-extend-plugin": true,
             "drupal/core-composer-scaffold": true,
             "drupal/core-project-message": true,
-            "phpstan/extension-installer": true,
-            "dealerdirect/phpcodesniffer-composer-installer": true,
             "php-http/discovery": true,
+            "phpstan/extension-installer": true,
             "simplesamlphp/composer-module-installer": true,
-            "drupal/console-extend-plugin": true,
-            "cweagans/composer-patches": true,
-            "zaporylie/composer-drupal-optimizations": true,
+            "simplesamlphp/composer-xmlprovider-installer": true,
+            "symfony/runtime": true,
             "wikimedia/composer-merge-plugin": true,
-            "simplesamlphp/composer-xmlprovider-installer": true
+            "zaporylie/composer-drupal-optimizations": true
         },
         "sort-packages": true
     },
